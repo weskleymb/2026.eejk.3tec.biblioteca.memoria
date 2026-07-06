@@ -1,0 +1,20 @@
+# Pasta gerada pelo Maven com os arquivos compilados (.class, .jar, relatórios de teste)
+target/
+
+# Arquivos de configuração de IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
